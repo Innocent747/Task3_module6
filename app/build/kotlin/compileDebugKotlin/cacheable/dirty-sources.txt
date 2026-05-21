@@ -1,0 +1,14 @@
+C:\Users\egorl\AndroidStudioProjects\Task3module6\app\src\main\java\com\example\task3module6\MainActivity.kt
+C:\Users\egorl\AndroidStudioProjects\Task3module6\app\src\main\java\com\example\task3module6\presentation\navigation\AppNavHost.kt
+C:\Users\egorl\AndroidStudioProjects\Task3module6\app\src\main\java\com\example\task3module6\domain\usecase\UseCases.kt
+C:\Users\egorl\AndroidStudioProjects\Task3module6\app\src\main\java\com\example\task3module6\presentation\screens\UserDetailScreen.kt
+C:\Users\egorl\AndroidStudioProjects\Task3module6\app\src\main\java\com\example\task3module6\data\remote\api\DummyJsonApi.kt
+C:\Users\egorl\AndroidStudioProjects\Task3module6\app\src\main\java\com\example\task3module6\presentation\screens\LoginScreen.kt
+C:\Users\egorl\AndroidStudioProjects\Task3module6\app\src\main\java\com\example\task3module6\presentation\viewmodel\ViewModels.kt
+C:\Users\egorl\AndroidStudioProjects\Task3module6\app\src\main\java\com\example\task3module6\di\AppModule.kt
+C:\Users\egorl\AndroidStudioProjects\Task3module6\app\src\main\java\com\example\task3module6\data\repository\AuthRepositoryImpl.kt
+C:\Users\egorl\AndroidStudioProjects\Task3module6\app\src\main\java\com\example\task3module6\domain\model\Models.kt
+C:\Users\egorl\AndroidStudioProjects\Task3module6\app\src\main\java\com\example\task3module6\data\local\TokenDataStore.kt
+C:\Users\egorl\AndroidStudioProjects\Task3module6\app\src\main\java\com\example\task3module6\data\remote\dto\Dtos.kt
+C:\Users\egorl\AndroidStudioProjects\Task3module6\app\src\main\java\com\example\task3module6\domain\repository\AuthRepository.kt
+C:\Users\egorl\AndroidStudioProjects\Task3module6\app\src\main\java\com\example\task3module6\presentation\screens\UsersListScreen.kt

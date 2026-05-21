@@ -1,0 +1,6 @@
+-keep,allowobfuscation,allowshrinking class com.example.task3module6.presentation.viewmodel.LoginViewModel
+-keep,allowobfuscation,allowshrinking class com.example.task3module6.presentation.viewmodel.LoginViewModel
+-keep,allowobfuscation,allowshrinking class com.example.task3module6.presentation.viewmodel.UserDetailViewModel
+-keep,allowobfuscation,allowshrinking class com.example.task3module6.presentation.viewmodel.UserDetailViewModel
+-keep,allowobfuscation,allowshrinking class com.example.task3module6.presentation.viewmodel.UsersViewModel
+-keep,allowobfuscation,allowshrinking class com.example.task3module6.presentation.viewmodel.UsersViewModel
